@@ -1,0 +1,6 @@
+{
+  "name": "Simulador Pro PDF",
+  "description": "Simulador interactivo de exámenes PDF con carga de preguntas, cotejo automático de claves destacadas en verde y reportes PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
